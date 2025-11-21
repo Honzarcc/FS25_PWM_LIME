@@ -106,7 +106,7 @@ A: No, only works with LIME and LIQUIDLIME fill types.
 
 ## Support
 
-- **Issues**: Report bugs via [GitHub Issues](https://github.com/Honzarcc/FS25_LiquidLime/issues)
+- **Issues**: Report bugs via [GitHub Issues](https://github.com/Honzarcc/FS25_PWM_LIME/issues)
 - **Questions**: Check existing issues or create a new one
 
 ## Credits
