@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<modDesc descVersion="103">
+    <author>honza.rcc</author>
+    <version>3.0.0</version>
+    
+    <title>
+        <en>Liquid Lime Sprayer - Reduced Consumption, Perfect pH</en>
+        <de>Flüssigkalk-Spritze - Reduzierter Verbrauch, perfektes pH</de>
+        <cs>Postřikovač tekutého vápna - Snížená spotřeba, perfektní pH</cs>
+    </title>
+    
+    <description>
+        <en><![CDATA[
+Liquid Lime Sprayer - 30% Tank Usage, 100% pH Correction
+
+Use only 30% lime from your tank, but fields still get 100% pH correction! Perfect for economy gameplay.
+
+Key Features:
+• Automatic: Works with ALL sprayers across entire save game
+• Tank Usage: Only 30% of normal lime consumption (70% savings!)
+• Perfect pH Correction: Fields still get 100% lime application
+• No Configuration: Just install and use - it works automatically
+• Economy Friendly: Massive savings without cheating (fields get proper treatment)
+
+How It Works:
+• Tank: Uses only 30% of lime (e.g., 600 l/ha instead of 2000 l/ha)
+• Ground: Gets 100% lime application (perfect pH correction to 7.0)
+• Result: 70% cost savings, perfect field treatment!
+
+How to Use:
+1. Install mod
+2. Fill any sprayer with LIME or LIQUIDLIME
+3. Spray normally - that's it!
+4. Tank uses 30%, ground gets 100%
+
+Technical:
+• Works with ALL sprayers automatically
+• Compatible with Precision Farming mod
+• Supports LIQUIDLIME and standard LIME filltypes
+• PWM equipment detection (better with PWM-equipped sprayers)
+• Hardcoded at 30% - no settings needed
+]]></en>
+        <de><![CDATA[
+Flüssigkalk-Spritze - 30% Tankverbrauch, 100% pH-Korrektur
+
+Verwenden Sie nur 30% Kalk aus Ihrem Tank, aber Felder erhalten trotzdem 100% pH-Korrektur! Perfekt für Wirtschafts-Gameplay.
+
+Hauptfunktionen:
+• Automatisch: Funktioniert mit ALLEN Spritzen
+• Tankverbrauch: Nur 30% des normalen Kalkverbrauchs (70% Einsparung!)
+• Perfekte pH-Korrektur: Felder erhalten 100% Kalkausbringung
+• Keine Konfiguration: Einfach installieren und verwenden
+• Wirtschaftlich: Massive Einsparungen ohne Betrug
+
+Wie es funktioniert:
+• Tank: Verwendet nur 30% Kalk (z.B. 600 l/ha statt 2000 l/ha)
+• Boden: Erhält 100% Kalkausbringung (perfekte pH-Korrektur auf 7,0)
+• Ergebnis: 70% Kosteneinsparung, perfekte Feldbehandlung!
+
+Verwendung:
+1. Mod installieren
+2. Beliebige Spritze mit LIME oder LIQUIDLIME füllen
+3. Normal spritzen - das war's!
+4. Tank verwendet 30%, Boden erhält 100%
+]]></de>
+        <cs><![CDATA[
+Postřikovač tekutého vápna - 30% spotřeba z nádrže, 100% korekce pH
+
+Použijte pouze 30% vápna z nádrže, ale pole stále dostanou 100% korekci pH! Perfektní pro ekonomickou hru.
+
+Klíčové funkce:
+• Automatické: Funguje se VŠEMI postřikovači
+• Spotřeba z nádrže: Pouze 30% normální spotřeby vápna (70% úspora!)
+• Perfektní korekce pH: Pole dostanou 100% aplikaci vápna
+• Bez konfigurace: Stačí nainstalovat a používat
+• Ekonomické: Obrovské úspory bez podvádění
+
+Jak to funguje:
+• Nádrž: Používá pouze 30% vápna (např. 600 l/ha místo 2000 l/ha)
+• Půda: Dostává 100% aplikaci vápna (perfektní korekce pH na 7,0)
+• Výsledek: 70% úspora nákladů, perfektní ošetření pole!
+
+Použití:
+1. Nainstalujte mod
+2. Naplňte jakýkoli postřikovač LIME nebo LIQUIDLIME
+3. Postřikujte normálně - to je vše!
+4. Nádrž používá 30%, půda dostává 100%
+]]></cs>
+    </description>
+    
+    <iconFilename>icon.dds</iconFilename>
+    <multiplayer supported="true"/>
+    
+    <!-- Add LIME to SPRAYER category via XML -->
+    <fillTypes filename="xml/fillTypes.xml" />
+    
+    <!-- Optional dependency on Liquid Lime mod for LIQUIDLIME filltype -->
+    <!-- If not present, will use standard LIME filltype -->
+    
+    <extraSourceFiles>
+        <sourceFile filename="scripts/LiquidLimeInit.lua"/>
+        <sourceFile filename="scripts/LiquidLimeSprayer.lua"/>
+    </extraSourceFiles>
+    
+    <specializations>
+        <specialization name="liquidLimeSprayer" className="LiquidLimeSprayer" filename="scripts/LiquidLimeSprayer.lua"/>
+    </specializations>
+
+    
+    <storeItems>
+        <!-- This mod adds functionality to existing sprayers via specialization -->
+        <!-- No new store items are added -->
+    </storeItems>
+    
+    
+    <!-- No actions or input bindings needed - works automatically -->
+    
+</modDesc>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<map>
+    <fillTypeCategories>      
+        <!-- Add LIME to SPRAYER category so sprayers can use lime -->
+        <fillTypeCategory name="SPRAYER">LIME</fillTypeCategory>
+    </fillTypeCategories>
+</map>

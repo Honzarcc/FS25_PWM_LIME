@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<l10n>
+    <!-- English localization -->
+    <!-- Mod has no UI elements - works automatically at 30% tank usage -->
+    <elements>
+        <!-- No translations needed - mod is fully automatic -->
+    </elements>
+</l10n>
